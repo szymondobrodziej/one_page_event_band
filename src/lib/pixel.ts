@@ -1,7 +1,7 @@
 /** Meta Pixel and the visitor's decision about it. Nothing is requested from Meta before the visitor agrees, which is
  *  also why Meta's <noscript> image is left out: without JavaScript there is no way to agree. */
 
-export const META_PIXEL_ID = "2833174620430368";
+export const META_PIXEL_ID = "1772065144449861";
 
 const STORAGE_KEY = "a11-cookies";
 
