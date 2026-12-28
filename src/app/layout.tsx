@@ -42,6 +42,7 @@ export const metadata: Metadata = {
     title: site.title,
     description: site.description,
   },
+  other: { "facebook-domain-verification": "xj0zfchhysb1a61myhvzjo7ujwca8n" },
   robots: indexable ? { index: true, follow: true } : { index: false, follow: false },
 };
 
