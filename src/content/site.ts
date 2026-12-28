@@ -254,6 +254,15 @@ export const contact = typeset({
   messageHint: "Data, miejsce, liczba gości",
 });
 
+export const cookies = typeset({
+  label: "Zgoda na pliki cookies",
+  body: "Za Twoją zgodą używamy plików cookies Meta, żeby mierzyć skuteczność naszych reklam na Facebooku i Instagramie.",
+  more: "Szczegóły",
+  allow: "Zgadzam się",
+  deny: "Odrzucam",
+  settings: "Ustawienia cookies",
+});
+
 export const photos = {
   trumpet: { src: "/media/photos/a11-foto-1.jpg", alt: "Trąbka w dłoni muzyka, wyłaniająca się z ciemności sceny", w: 1600, h: 2400 },
   // Portrait crop from the client's 6000x4000 original: the contact panel is tall, so a landscape file would be upscaled.

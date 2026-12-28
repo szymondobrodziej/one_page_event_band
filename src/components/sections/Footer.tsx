@@ -1,4 +1,5 @@
 import { cta, footer, site } from "@/content/site";
+import { CookieSettings } from "../CookieConsent";
 import { Lockup } from "../Logo";
 
 const COLUMN_HEAD = "mb-1 font-display text-[15px] font-medium";
@@ -51,6 +52,7 @@ export function Footer() {
               <a href="/polityka-prywatnosci" className={LINK}>
                 Polityka prywatności
               </a>
+              <CookieSettings className={`${LINK} cursor-pointer text-left`} />
               {site.company && <span className="py-2 text-[15px] text-stone">{site.company}</span>}
             </div>
           </div>

@@ -4,6 +4,7 @@ import { getImageProps } from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { contact, photos, site } from "@/content/site";
 import { ENQUIRY_LIMITS, HONEYPOT_FIELD, parseEnquiry, type EnquiryErrors } from "@/lib/enquiry";
+import { trackLead } from "@/lib/pixel";
 
 /** A 1x1 transparent GIF: what the hidden <img> points at below 1040px, so nothing is fetched there. */
 const BLANK = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
@@ -136,6 +137,7 @@ export function Contact() {
       }
       formRef.current?.reset();
       setStatus({ kind: "sent" });
+      trackLead();
     } catch {
       setStatus({ kind: "error", message: "Brak połączenia. Sprawdź internet i spróbuj ponownie." });
     }
